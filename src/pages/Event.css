@@ -1,0 +1,298 @@
+
+/* =========================
+   EVENTIFY EVENTS PAGE
+========================= */
+
+.events-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding-bottom: 70px;
+}
+
+/* PAGE HEADING */
+
+.events-heading {
+    background: linear-gradient(135deg, #142b4a, #245783);
+    color: white;
+    text-align: center;
+    padding: 75px 20px 85px;
+}
+
+.events-label {
+    color: #55b8f2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.events-heading h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 0 0 18px;
+}
+
+.events-heading > p:last-child {
+    color: #dce8f5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* EVENTS CONTENT */
+
+.events-content {
+    width: min(1100px, 90%);
+    margin: -30px auto 0;
+    position: relative;
+}
+
+/* SEARCH BAR */
+
+.event-search {
+    width: 100%;
+    padding: 18px 22px;
+    border: 1px solid #dce4ed;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    outline: none;
+    box-shadow: 0 5px 20px rgba(20, 43, 74, 0.08);
+}
+
+.event-search:focus {
+    border-color: #399bd8;
+    box-shadow: 0 0 0 3px rgba(57, 155, 216, 0.12);
+}
+
+/* CATEGORY BUTTONS */
+
+.event-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.category-btn {
+    padding: 11px 22px;
+    border: 1px solid #dce4ed;
+    border-radius: 25px;
+    background: white;
+    color: #52647a;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.category-btn:hover {
+    border-color: #399bd8;
+    color: #245783;
+}
+
+.category-btn.active {
+    background: #142b4a;
+    border-color: #142b4a;
+    color: white;
+}
+
+/* EVENTS GRID */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* EVENT CARD */
+
+.event-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5ebf2;
+    box-shadow: 0 5px 18px rgba(20, 43, 74, 0.05);
+    transition: 0.25s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(20, 43, 74, 0.10);
+}
+
+.event-card-top {
+    height: 12px;
+    background: linear-gradient(90deg, #142b4a, #55b8f2);
+}
+
+.event-card-top span {
+    display: none;
+}
+
+.event-card-body {
+    padding: 25px;
+}
+
+.event-date {
+    color: #399bd8;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.event-card-body h2 {
+    color: #142b4a;
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.event-description {
+    color: #77869a;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+}
+
+.event-location {
+    color: #52647a;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.event-details-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #eaf5fc;
+    color: #245783;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.event-details-btn:hover {
+    background: #142b4a;
+    color: white;
+}
+
+/* EMPTY SEARCH RESULT */
+
+.no-events {
+    color: #77869a;
+    padding: 30px 0;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* =========================
+   EVENT DETAILS POPUP
+========================= */
+
+.event-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 25, 45, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.event-modal {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    color: #52647a;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.modal-category {
+    color: #399bd8;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.event-modal h2 {
+    color: #142b4a;
+    margin: 15px 0;
+}
+
+.modal-description {
+    color: #77869a;
+    line-height: 1.7;
+}
+
+.modal-information {
+    background: #f4f7fb;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 25px 0;
+    color: #52647a;
+    font-size: 14px;
+}
+
+.modal-close-btn {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #142b4a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.modal-close-btn:hover {
+    background: #245783;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+    .events-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .events-heading {
+        padding: 60px 20px 75px;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-categories {
+        gap: 8px;
+    }
+
+    .category-btn {
+        padding: 10px 15px;
+    }
+
+    .event-modal {
+        padding: 30px 22px;
+    }
+}
